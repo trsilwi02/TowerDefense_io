@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - Castle
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - MAP
+  - Water
+  - UI
+  - Road
+  - 
+  - 
+  - 
+  - object
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackGround
+    uniqueID: 1057453125
+    locked: 0
+  - name: Road&Building
+    uniqueID: 148707271
+    locked: 0
+  - name: Object
+    uniqueID: 3164611141
+    locked: 0
+  - name: UI
+    uniqueID: 970781205
+    locked: 0
+  - name: Test
+    uniqueID: 3739385665
+    locked: 0
+  m_RenderingLayers:
+  - Default

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9eed7e0dc94cd1442a1f949f6211857f, type: 3}
+  m_Name: MagicTower
+  m_EditorClassIdentifier: 
+  nameString: magicTower
+  prefabs: {fileID: 3494068032442068577, guid: cd1f159832b641e498830d843ba69c8a, type: 3}
+  cash: 350
